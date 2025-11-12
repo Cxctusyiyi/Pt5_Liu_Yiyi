@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="races_starwars">
+        <item>Ewok</item>
+        <item>Gen\'Dai</item>
+        <item>Genosià</item>
+        <item>Gorax</item>
+        <item>Gungan</item>
+        <item>Hutt</item>
+        <item>Jawa</item>
+        <item>Kel tor</item>
+        <item>Mandalorians</item>
+        <item>Massiff</item>
+        <item>Mon Calamari</item>
+        <item>Moradors de les sorres</item>
+        <item>Neimoidians</item>
+        <item>Porg</item>
+        <item>Quarren</item>
+        <item>Rakatan</item>
+        <item>Rancor</item>
+        <item>Teek</item>
+        <item>Sarlacc</item>
+        <item>Tauntaun</item>
+        <item>Ugnaught</item>
+        <item>Wampa</item>
+        <item>Weequay</item>
+        <item>Wookiee</item>
+        <item>Yuuzhan vong</item>
+        <item>Yuzzum</item>
+        <item>Zabrak</item>
+    </string-array>
+
+    <string-array name="races_starwars_default">
+        <item>ewok</item>
+        <item>gendai</item>
+    </string-array>
+
+    <string-array name="races_starwars_values">
+        <item>ewok</item>
+        <item>gendai</item>
+        <item>genosia</item>
+        <item>gorax</item>
+        <item>gungan</item>
+        <item>hutt</item>
+        <item>jawa</item>
+        <item>kel_tor</item>
+        <item>mandalorians</item>
+        <item>massiff</item>
+        <item>mon_calamari</item>
+        <item>moradors_sorres</item>
+        <item>neimoidians</item>
+        <item>porg</item>
+        <item>quarren</item>
+        <item>rakatan</item>
+        <item>rancor</item>
+        <item>teek</item>
+        <item>sarlacc</item>
+        <item>tauntaun</item>
+        <item>ugnaught</item>
+        <item>wampa</item>
+        <item>weequay</item>
+        <item>wookiee</item>
+        <item>yuuzhan_vong</item>
+        <item>yuzzum</item>
+        <item>zabrak</item>
+    </string-array>
+
+    <string-array name="pellicules_starwars">
+        <item>Star Wars: A New Hope</item>
+        <item>Star Wars: The Empire Strikes Back</item>
+        <item>Star Wars: Return of the Jedi</item>
+        <item>Star Wars: The Phantom Menace</item>
+        <item>Star Wars: Attack of the Clones</item>
+        <item>Star Wars: Revenge of the Sith</item>
+        <item>Star Wars: The Force Awakens</item>
+        <item>Star Wars: The Last Jedi</item>
+        <item>Star Wars: The Rise of Skywalker</item>
+    </string-array>
+
+    <string-array name="pellicules_starwars_values">
+        <item>new_hope</item>
+        <item>empire_strikes_back</item>
+        <item>return_of_the_jedi</item>
+        <item>phantom_menace</item>
+        <item>attack_of_the_clones</item>
+        <item>revenge_of_the_sith</item>
+        <item>force_awakens</item>
+        <item>last_jedi</item>
+        <item>rise_of_skywalker</item>
+    </string-array>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<preferences xmlns:android="http://schemas.android.com/apk/res/android">
+        <EditTextPreference
+            android:key="nom_cognoms"
+            android:title="Nom i Cognoms"
+            android:defaultValue=""
+            android:inputType="text"
+            android:hint="Escriu el teu nom i cognoms" />
+
+        <MultiSelectListPreference
+            android:key="races_starwars"
+            android:title="Races preferides Star Wars"
+            android:defaultValue=""
+            android:entries="@array/races_starwars_default"
+            android:entryValues="@array/races_starwars_values"
+ />
+
+        <SwitchPreference
+            android:key="notificacio_starwars"
+            android:title="Notificació de notícies d'Star Wars"
+            android:defaultValue="true"
+            android:summary="Rebre notificacions de notícies d'Star Wars" />
+
+        <ListPreference
+            android:key="pellicula_preferida"
+            android:title="Pel·lícula d'Star Wars preferida"
+            android:defaultValue=""
+            android:entries="@array/pellicules_starwars"
+            android:entryValues="@array/pellicules_starwars_values"
+            android:summary="Selecciona la teva pel·lícula preferida de Star Wars" />
+</preferences>
